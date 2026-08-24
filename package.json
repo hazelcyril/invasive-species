@@ -1,8 +1,9 @@
 {
   "name": "invasive-species",
   "scripts": {
-    "start": "parcel ./src/index.html",
-    "predeploy": "rm -rf dist && parcel build ./src/index.html --public-url https://github.com/hazelcyril/invasive-species",
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url .",
+    "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
   "devDependencies": {
