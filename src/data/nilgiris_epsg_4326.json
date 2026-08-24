@@ -1,0 +1,280 @@
+{
+  "type": "Topology",
+  "arcs": [[[19827, 47893], [8097, 3887], [5623, -8777], [18684, 80], [20682, -4869], [5379, -4707], [-2223, -4421], [2021, -4159], [-2975, 105], [-24, -3762], [-5014, -2576], [1867, -1261], [-9571, -1775], [-93, -5214], [-8259, -426], [-3391, -4291], [-2941, 1721], [-7730, -6866], [-13592, 1683], [-3500, -2265], [-647, 5023], [9399, 6207], [-211, 5922], [-9020, 2964], [-3825, 5208], [-17099, 2570], [-1464, 10475], [4535, 2854], [2709, -2852], [5236, 1852], [2999, 3973], [4490, 95], [-142, 3602]]],
+  "transform": {
+    "scale": [0.000009999961681908722, 0.00000999994206257242],
+    "translate": [76.233101, 11.187402]
+  },
+  "objects": {
+    "1108696349": {
+      "type": "GeometryCollection",
+      "geometries": [
+        {
+          "arcs": [[0]],
+          "type": "Polygon",
+          "properties": {
+            "edtf:cessation": "uuuu",
+            "edtf:inception": "uuuu",
+            "geom:area": 0.211625,
+            "geom:area_square_m": 2564645874.943119,
+            "geom:bbox": "76.233101,11.187402,77.016018,11.705199",
+            "geom:latitude": 11.455893,
+            "geom:longitude": 76.641877,
+            "iso:country": "IN",
+            "label:eng_x_preferred_longname": [
+              "The Nilgiris District"
+            ],
+            "label:eng_x_preferred_placetype": [
+              "district"
+            ],
+            "label:hin_x_preferred_longname": [
+              "नीलगिरि जिला"
+            ],
+            "label:hin_x_preferred_placetype": [
+              "ज़िला"
+            ],
+            "lbl:latitude": 11.45165,
+            "lbl:longitude": 76.680269,
+            "lbl:max_zoom": 10,
+            "lbl:min_zoom": 8,
+            "meso:admin_1": "Tamil Nadu",
+            "meso:dissme": "Tamil NaduThe Nilgiris",
+            "meso:gadm_admin": "The Nilgiris",
+            "meso:gadm_hasc2": "IN.TN.NI",
+            "meso:gaul_admin": "Nilgiris",
+            "meso:mps_x": 76.680269,
+            "meso:mps_y": 11.45165,
+            "meso:name_en": "The Nilgiris",
+            "meso:source": "DATAMEET",
+            "mps:latitude": 11.45165,
+            "mps:longitude": 76.680269,
+            "mz:hierarchy_label": 1,
+            "mz:is_current": 1,
+            "mz:min_zoom": 6,
+            "name:ara_x_preferred": [
+              "ضاحية نيلغيريس"
+            ],
+            "name:ara_x_variant": [
+              "ضاحية نلغيري"
+            ],
+            "name:arz_x_preferred": [
+              "نلجيرى"
+            ],
+            "name:ast_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:ben_bn_x_preferred": [
+              "নীলগিরি পর্বতমালা"
+            ],
+            "name:ben_in_x_preferred": [
+              "নীলগিরি পর্বতমালা"
+            ],
+            "name:ben_x_preferred": [
+              "নীলগিরি জেলা"
+            ],
+            "name:bho_x_preferred": [
+              "नीलगिरी जिला"
+            ],
+            "name:cat_x_preferred": [
+              "Districte de Nilgiris"
+            ],
+            "name:deu_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:eng_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:eng_x_variant": [
+              "The Nilgiris",
+              "Nilgiris district"
+            ],
+            "name:eus_x_preferred": [
+              "Nilgiris barrutia"
+            ],
+            "name:fas_x_preferred": [
+              "بخش نیلاگیری"
+            ],
+            "name:fin_x_preferred": [
+              "Nilgirien piirikunta"
+            ],
+            "name:fra_x_preferred": [
+              "district des Nilgiris"
+            ],
+            "name:guj_x_preferred": [
+              "નિલગીરીઝ"
+            ],
+            "name:guj_x_variant": [
+              "નીલગિરી જિલ્લો"
+            ],
+            "name:hin_x_preferred": [
+              "नीलगिरी"
+            ],
+            "name:hin_x_variant": [
+              "नीलगिरि जिला"
+            ],
+            "name:ita_x_preferred": [
+              "distretto dei Nilgiri"
+            ],
+            "name:jpn_x_preferred": [
+              "ニーラギリ県"
+            ],
+            "name:kan_x_preferred": [
+              "ದಿ ನೀಲ್"
+            ],
+            "name:kan_x_variant": [
+              "ನೀಲಿಗಿರೀಸ್ ಜಿಲ್ಲೆ"
+            ],
+            "name:kor_x_preferred": [
+              "닐기리스 구"
+            ],
+            "name:kor_x_variant": [
+              "닐기리스구"
+            ],
+            "name:mal_x_preferred": [
+              "ദി നീലഗിരിസ്"
+            ],
+            "name:mal_x_variant": [
+              "നീലഗിരി ജില്ല"
+            ],
+            "name:mar_x_preferred": [
+              "नीलगिरी"
+            ],
+            "name:mar_x_variant": [
+              "निलगिरी जिल्हा"
+            ],
+            "name:nan_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:nep_x_preferred": [
+              "नीलगिरि जिल्ला"
+            ],
+            "name:new_x_preferred": [
+              "नीलगिरि जिल्ला"
+            ],
+            "name:nld_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:nob_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:ori_x_preferred": [
+              "ନିଲଗିରି ଜିଲ୍ଲ୍"
+            ],
+            "name:pan_x_preferred": [
+              "ਦ ਨੀਲਗਿਰੀਜ਼"
+            ],
+            "name:pan_x_variant": [
+              "ਨੀਲਗਿਰੀ ਜ਼ਿਲ੍ਹਾ"
+            ],
+            "name:pnb_x_preferred": [
+              "ضلع نلگیرس"
+            ],
+            "name:pol_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:por_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:rus_x_preferred": [
+              "Нилгири"
+            ],
+            "name:san_x_preferred": [
+              "नीलगिरीमण्डलम्"
+            ],
+            "name:sat_x_preferred": [
+              "ᱱᱤᱞᱜᱤᱨᱤ ᱦᱚᱱᱚᱛ"
+            ],
+            "name:spa_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:swe_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:tam_x_preferred": [
+              "நீலகிரி"
+            ],
+            "name:tam_x_variant": [
+              "நீலகிரி மாவட்டம்",
+              "நீலகிரி மலை"
+            ],
+            "name:tel_x_preferred": [
+              "ది నీల్"
+            ],
+            "name:tel_x_variant": [
+              "నీలిగిరి",
+              "నీలిగిరి జిల్లా"
+            ],
+            "name:ukr_x_preferred": [
+              "Нілгірі"
+            ],
+            "name:urd_x_preferred": [
+              "نیل گیری"
+            ],
+            "name:urd_x_variant": [
+              "نیلاگیری ضلع"
+            ],
+            "name:vie_x_preferred": [
+              "Nilgiris"
+            ],
+            "name:zho_x_preferred": [
+              "尼爾吉利斯縣"
+            ],
+            "name:zho_x_variant": [
+              "尼尔吉里斯县"
+            ],
+            "src:geom": "meso",
+            "src:lbl_centroid": "mapshaper",
+            "src:population": "statoids",
+            "src:population_date": "2011-02-09",
+            "statoids:area_km": "2549",
+            "statoids:as_of_date": "2011-02-09",
+            "statoids:capital": "Udhagamandalam",
+            "statoids:country": "IN",
+            "statoids:hasc": "IN.TN",
+            "statoids:name": "Nilgiris",
+            "statoids:population": "735394",
+            "statoids:statoid": "IN.TN.NI",
+            "statoids:timezone": "+5:30",
+            "statoids:type": "district",
+            "wof:belongsto": [
+              102191569,
+              85632469,
+              85672245
+            ],
+            "wof:breaches": [],
+            "wof:concordances": {
+              "hasc:id": "IN.TN.NI",
+              "wd:id": "Q15188"
+            },
+            "wof:concordances_official": "hasc:id",
+            "wof:country": "IN",
+            "wof:created": 1474494855,
+            "wof:geomhash": "61223d3faa96621b6022fb91ccfbf2a0",
+            "wof:hierarchy": [
+              {
+                "continent_id": 102191569,
+                "country_id": 85632469,
+                "county_id": 1108696349,
+                "region_id": 85672245
+              }
+            ],
+            "wof:id": 1108696349,
+            "wof:lastmodified": 1695886207,
+            "wof:name": "The Nilgiris",
+            "wof:parent_id": 85672245,
+            "wof:placetype": "county",
+            "wof:placetype_local": "district",
+            "wof:population": 735394,
+            "wof:population_rank": 11,
+            "wof:repo": "whosonfirst-data-admin-in",
+            "wof:shortcode": "NI",
+            "wof:superseded_by": [],
+            "wof:supersedes": [],
+            "wof:tags": []
+          },
+          "id": 1108696349
+        }
+      ]
+    }
+  }
+}
