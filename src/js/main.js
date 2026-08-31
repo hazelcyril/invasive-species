@@ -6,5 +6,7 @@ import invasives from "../data/invasive_species.json";
 import world from "../data/world.json";
 
 drawWorldMap(invasives, world);
+
+// plot distibution of all invasive species on pageload
 drawNilgirisMap("allspecies");
 

@@ -66,19 +66,28 @@ const speciesImages = {
     "Ulex europaeus": europaeusImg,
 };
 
+// Converting TopoJSON to GeoJSON. Note that 1108696349 is the object code for
+// the Nilgiris.
+// File from https://github.com/whosonfirst-data/whosonfirst-data-admin-in/blob/master/data/110/869/634/9/1108696349.geojson
 let departments = topojson.feature(nilgiris, nilgiris.objects[1108696349]).features;
+// Extracting borders
 let borders = topojson.mesh(nilgiris, nilgiris.objects[1108696349]);
 
+// Map dimensions
 const width = 400;
 const height = 400;
 
 const projection = geoMercator();
 
+// fitSize() automatically sets scale and transform properties
+// to fit the GeoJSON object in the bounding box.
+// https://d3js.org/d3-geo/projection#projection_fitSize
 projection.fitSize([width, height], {
     type: "FeatureCollection",
     features: departments
 });
 
+// Initialising path generator
 const geoPathGenerator = geoPath()
     .projection(projection);
 
@@ -86,6 +95,7 @@ const nilgirisSvg = select('#map-nilgiris')
     .append("svg")
     .attr("viewBox", `0 0 ${width} ${height}`);
 
+// appending border-outline paths
 nilgirisSvg
     .selectAll(".department")
     .data(departments)
@@ -96,6 +106,8 @@ nilgirisSvg
     .attr("stroke", "#09131b")
     .attr("stroke-opacity", 0.4);
 
+// loading images for selected species
+// key-value dictionary approach used as there were conflicts with ParcelJS
 function updateSpeciesImage(speciesName) {
     const imageContainer = document.getElementById('species-image');
     imageContainer.innerHTML = '';
@@ -116,13 +128,15 @@ function updateSpeciesImage(speciesName) {
 }
 
 export const drawNilgirisMap = (speciesName) => {
-
+    // loading species image 
     updateSpeciesImage(speciesName);
 
+    // filter out observations for selected species
     const selectedObservations = (speciesName === "allspecies"
         ? observations
         : observations.filter(o => o.scientific_name === speciesName));
-
+    
+    // plot observations as translucent circles
     nilgirisSvg
         .selectAll(".observations")
         .data(selectedObservations)
@@ -149,8 +163,4 @@ export const drawNilgirisMap = (speciesName) => {
         })
         .attr("fill-opacity", 0.6);
 
-};
-
-export const updateNilgirisMap = (species) => {
-    drawNilgirisMap(species);
 };
