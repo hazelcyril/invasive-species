@@ -1,0 +1,262 @@
+[
+ {
+   "scientific_name": "Acacia mearnsii",
+   "common_name": "Black Wattle",
+   "family": "Fabaceae",
+   "native_country": "Australia",
+   "native_country_code": "AU",
+   "purpose": "Timber",
+   "introduction_year": 1840,
+   "habit": "tree"
+ },
+ {
+   "scientific_name": "Ageratina adenophora",
+   "common_name": "Mexican Devil",
+   "family": "Asteraceae",
+   "native_country": "Mexico",
+   "native_country_code": "MX",
+   "purpose": "Ornamental",
+   "introduction_year": 1900,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Ageratum conyzoides",
+   "common_name": "Billygoat Weed",
+   "family": "Asteraceae",
+   "native_country": "Brazil",
+   "native_country_code": "BR",
+   "purpose": "Ornamental",
+   "introduction_year": 1880,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Ageratum houstonianum",
+   "common_name": "Mexican Paintbrush",
+   "family": "Asteraceae",
+   "native_country": "Guatemala",
+   "native_country_code": "GT",
+   "purpose": "Ornamental",
+   "introduction_year": 1900,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Alternanthera philoxeroides",
+   "common_name": "Alligator Weed",
+   "family": "Amaranthaceae",
+   "native_country": "Argentina",
+   "native_country_code": "AR",
+   "purpose": "Accidental",
+   "introduction_year": 1940,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Asclepias curassavica",
+   "common_name": "Tropical Milkweed",
+   "family": "Asclepiadaceae",
+   "native_country": "Mexico",
+   "native_country_code": "MX",
+   "purpose": "Ornamental",
+   "introduction_year": 1900,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Bidens pilosa",
+   "common_name": "Black Jack",
+   "family": "Asteraceae",
+   "native_country": "Brazil",
+   "native_country_code": "BR",
+   "purpose": "Accidental",
+   "introduction_year": 1890,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Cestrum aurantiacum",
+   "common_name": "Orange Jessamine",
+   "family": "Solanaceae",
+   "native_country": "Mexico",
+   "native_country_code": "MX",
+   "purpose": "Ornamental",
+   "introduction_year": 1900,
+   "habit": "shrub"
+ },
+ {
+   "scientific_name": "Chromolaena odorata",
+   "common_name": "Jack in the Bush",
+   "family": "Asteraceae",
+   "native_country": "United States",
+   "native_country_code": "US",
+   "purpose": "Ornamental",
+   "introduction_year": 1840,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Cytisus scoparius",
+   "common_name": "Scotch Broom",
+   "family": "Papilionaceae",
+   "native_country": "United Kingom",
+   "native_country_code": "GB",
+   "purpose": "Hedging",
+   "introduction_year": 1830,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Datura innoxia",
+   "common_name": "Angel's Trumpet",
+   "family": "Solanaceae",
+   "native_country": "United States",
+   "native_country_code": "US",
+   "purpose": "Medicinal",
+   "introduction_year": 1900,
+   "habit": "shrub"
+ },
+ {
+   "scientific_name": "Pontederia crassipes",
+   "common_name": "Common Water Hyacinth",
+   "family": "Pontederiaceae",
+   "native_country": "Brazil",
+   "native_country_code": "BR",
+   "purpose": "Ornamental",
+   "introduction_year": 1890,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Gamochaeta purpurea",
+   "common_name": "Purple Cudweed",
+   "family": "Asteraceae",
+   "native_country": "United States",
+   "native_country_code": "US",
+   "purpose": "Accidental",
+   "introduction_year": 1900,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Lantana camara",
+   "common_name": "Common Lantana",
+   "family": "Verbenaceae",
+   "native_country": "Mexico",
+   "native_country_code": "MX",
+   "purpose": "Hedging",
+   "introduction_year": 1800,
+   "habit": "shrub"
+ },
+ {
+   "scientific_name": "Mikania micrantha",
+   "common_name": "Mile-a-Minute Vine",
+   "family": "Asteraceae",
+   "native_country": "Brazil",
+   "native_country_code": "BR",
+   "purpose": "Camouflage",
+   "introduction_year": 1940,
+   "habit": "shrub"
+ },
+ {
+   "scientific_name": "Opuntia tuna",
+   "common_name": "Prickly Pear",
+   "family": "Cactaceae",
+   "native_country": "Mexico",
+   "native_country_code": "MX",
+   "purpose": "Hedging",
+   "introduction_year": 1850,
+   "habit": "shrub"
+ },
+ {
+   "scientific_name": "Parthenium hysterophorus",
+   "common_name": "Santa Maria Feverfew",
+   "family": "Asteraceae",
+   "native_country": "Mexico",
+   "native_country_code": "MX",
+   "purpose": "Accidental",
+   "introduction_year": 1950,
+   "habit": "shrub"
+ },
+ {
+   "scientific_name": "Passiflora mollissima",
+   "common_name": "Banana Passionfruit",
+   "family": "Passifloraceae",
+   "native_country": "Colombia",
+   "native_country_code": "CO",
+   "purpose": "Ornamental",
+   "introduction_year": 1900,
+   "habit": "climber"
+ },
+ {
+   "scientific_name": "Pennisetum clandestinum",
+   "common_name": "Kikuyu Grass",
+   "family": "Poaceae",
+   "native_country": "Kenya",
+   "native_country_code": "KE",
+   "purpose": "Fodder",
+   "introduction_year": 1920,
+   "habit": "grass"
+ },
+ {
+   "scientific_name": "Phragmites australis",
+   "common_name": "Common Reed",
+   "family": "Poaceae",
+   "native_country": "United Kingom",
+   "native_country_code": "GB",
+   "purpose": "Accidental",
+   "introduction_year": 1800,
+   "habit": "tree"
+ },
+ {
+   "scientific_name": "Pistia stratiotes",
+   "common_name": "Water Lettuce",
+   "family": "Araceae",
+   "native_country": "Egypt",
+   "native_country_code": "EG",
+   "purpose": "Ornamental",
+   "introduction_year": 1840,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Polygonum polystachyum",
+   "common_name": "Himalayan Knotweed",
+   "family": "Polygonaceae",
+   "native_country": "China",
+   "native_country_code": "CN",
+   "purpose": "Ornamental",
+   "introduction_year": 1900,
+   "habit": "herb"
+ },
+ {
+   "scientific_name": "Neltuma juliflora",
+   "common_name": "Mesquite",
+   "family": "Fabaceae",
+   "native_country": "Mexico",
+   "native_country_code": "MX",
+   "purpose": "Afforestation",
+   "introduction_year": 1870,
+   "habit": "tree"
+ },
+ {
+   "scientific_name": "Senna spectabilis",
+   "common_name": "Golden Wonder Tree",
+   "family": "Caesalpiniaceae",
+   "native_country": "Brazil",
+   "native_country_code": "BR",
+   "purpose": "Ornamental",
+   "introduction_year": 1980,
+   "habit": "tree"
+ },
+ {
+   "scientific_name": "Solanum mauritianum",
+   "common_name": "Woolly Nightshade",
+   "family": "Solanaceae",
+   "native_country": "Argentina",
+   "native_country_code": "AR",
+   "purpose": "Ornamental",
+   "introduction_year": 1900,
+   "habit": "shrub"
+ },
+ {
+   "scientific_name": "Ulex europaeus",
+   "common_name": "Gorse",
+   "family": "Papilionaceae",
+   "native_country": "United Kingdom",
+   "native_country_code": "GB",
+   "purpose": "Hedging",
+   "introduction_year": 1830,
+   "habit": "herb"
+ }
+]

@@ -1,0 +1,29 @@
+{
+  "name": "invasive-species",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url .",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "d3": "^7.9.0",
+    "d3-array": "^3.2.4",
+    "d3-axis": "^3.0.0",
+    "d3-brush": "^3.0.0",
+    "d3-force": "^3.0.0",
+    "d3-format": "^3.1.2",
+    "d3-geo": "^3.1.1",
+    "d3-random": "^3.0.1",
+    "d3-scale": "^4.0.2",
+    "d3-scale-chromatic": "^3.1.0",
+    "d3-selection": "^3.0.0",
+    "d3-shape": "^3.2.0",
+    "d3-transition": "^3.0.1",
+    "d3-zoom": "^3.0.0",
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.4",
+    "shx": "^0.3.2",
+    "topojson-client": "^3.1.0"
+  }
+}
